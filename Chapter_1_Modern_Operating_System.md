@@ -16,4 +16,11 @@ Membahas pengertian proses dan theard, perbedaan antara keduanya, serta cara sis
 Menjelaskan bagaimana sistem operasi membuat , menjalankan, dan mengakhiri, proses menggunakan proces scheduling dan context switching.
 ## Section 1.8: Manajemen Memori
 Membahas cara sistem operasi mengalokasikan, memantau, dan melindungi pengguna memori utama oleh berbagai proses.
-
+## Section 1.9 : Manajemen File
+Sistem operasi yang menyediakan mekanisme untuk menyimpan, mengakses, dan mengatur file
+# Section 1.10 : Manajemen Perangkat
+Mengatur komunikasi antar perangkat keras dab perangkat lunak melalui driver.
+## Section 1.11 : Keamanan dan Proteksi
+Sistem operasi melindungi data dan sumber daya dari akses tidak sah.
+## Section 1.12 : Kesimpulan 
+Sistem operasi merupakan komponen vital yang mmenjembatani pengguna dengan perangkat keras dan memastikan efesiensi serta keamanan sistem.
